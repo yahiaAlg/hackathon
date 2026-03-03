@@ -9,14 +9,12 @@ const Footer: React.FC = () => {
                         انطلق في رحلتك الابتكارية!
                     </h2>
                     <br />
-
                     <p className='mx-auto mt-4 max-w-sm text-white'>
-                        هل أنت مستعد لتحدي قدراتك والمشاركة في تطوير حلول مبتكرة؟ انضم إلى الهاكاثون وكن جزءًا من تجربة فريدة تجمع بين الإبداع والتكنولوجيا لتحقيق تأثير حقيقي!
+                        هل أنت مستعد لتحدي قدراتك والمشاركة في هاكثون الهندسة العكسية؟ انضم إلينا وكن جزءًا من تجربة فريدة تجمع بين التحليل التقني والرؤية الاقتصادية لتطوير حلول صناعية قابلة للتصنيع المحلي!
                     </p>
                 </div>
 
                 <div className='mt-16 border-t text-white border-gray-100 pt-8 sm:flex sm:items-center sm:justify-between lg:mt-24'>
-                    
                     <div className='mt-8 flex justify-center items-center gap-6 sm:mt-0 lg:justify-end'>
                         <a href="mailto:m.incubateur.ufas1@gmail.com" className='text-center'>incubateur.ufas1@gmail.com</a>
                     </div>
@@ -30,7 +28,6 @@ const Footer: React.FC = () => {
                                 className='transition hover:opacity-75'
                             >
                                 <span className='sr-only'>Facebook</span>
-
                                 <svg className='h-6 w-6' fill='currentColor' viewBox='0 0 24 24' aria-hidden='true'>
                                     <path
                                         fillRule='evenodd'
@@ -40,8 +37,6 @@ const Footer: React.FC = () => {
                                 </svg>
                             </a>
                         </li>
-
-
                     </ul>
                 </div>
             </div>

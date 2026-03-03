@@ -38,9 +38,8 @@ const FeedbackCard: React.FC<FeedbackCardProps> = ({
       <div className="mt-7 flex justify-between items-center gap-1">
         <div className="flex-1 flex flex-col">
           <p className="text-secondary font-medium text-[16px]">
-           {name}
+            {name}
           </p>
-         
         </div>
 
         <img
@@ -57,9 +56,9 @@ const Feedbacks: React.FC = () => {
   return (
     <div className={`mt-12 bg-darker rounded-[20px]`}>
       <div className={`bg-tertiary rounded-2xl ${styles.padding} text-right min-h-[300px]`}>
-        <motion.div variants={textVariant(0.2)}> {/* Pass delay value here */}
-          <p className={`${styles.sectionSubText} text-white`}>مراحل المسابقة</p>
-          <h2 className={`${styles.sectionHeadText} text-white`}>رحلتك في الهاكثون</h2>
+        <motion.div variants={textVariant(0.2)}>
+          <p className={`${styles.sectionSubText} text-white`}>الأحكام التنظيمية</p>
+          <h2 className={`${styles.sectionHeadText} text-white`}>شروط المشاركة والتنظيم</h2>
         </motion.div>
       </div>
       <div className={`-mt-20 pb-14 ${styles.paddingX} flex flex-wrap gap-7 text-right`}>

@@ -6,6 +6,8 @@ import { PageProps } from "@/types";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "../ui/dropdown-menu";
 import ResponsiveNavLink from "../ResponsiveNavLink";
 
+const NEW_REGISTRATION_LINK = 'https://docs.google.com/forms/d/e/1FAIpQLSeO8eYh_7o_wpjN7lw-67MUZx6ezhak8kAirWPRgQf44ZR0qg/viewform';
+
 const Navbar = () => {
   const { auth } = usePage<PageProps>().props;
   const [active, setActive] = useState("");
@@ -33,7 +35,7 @@ const Navbar = () => {
           {/* Logo Section */}
           <Link className="flex w-1/3 items-center gap-2" href={route("welcome")}>
             <img src={hackathonLogo} alt="logo" className="w-10 h-10 object-contain" />
-            <p>Ai in service of sociaty</p>
+            <p>هاكثون الهندسة العكسية</p>
           </Link>
 
           {/* Desktop Menu Links */}
@@ -58,17 +60,14 @@ const Navbar = () => {
 
           {/* Auth Links */}
           <div className="w-1/3 hidden md:flex justify-end">
-            
-              <div className="flex items-center space-x-4">
-                <a
-                  href='https://docs.google.com/forms/d/e/1FAIpQLSdFnzdCogUZq__MMmXS8_-rRkOOyp9DQQhZw1RT0V9UVs77_A/viewform'
-                  className="text-sm font-medium px-3 py-2 rounded-md hover:bg-blue-400 hover:text-white"
-                >
-                  التسجيل في المسابقة
-                </a>
-               
-              </div>
-            
+            <div className="flex items-center space-x-4">
+              <a
+                href={NEW_REGISTRATION_LINK}
+                className="text-sm font-medium px-3 py-2 rounded-md hover:bg-blue-400 hover:text-white"
+              >
+                التسجيل في المسابقة
+              </a>
+            </div>
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -108,17 +107,12 @@ const Navbar = () => {
                 {nav.title}
               </Link>
             ))}
-           
-                <a
-                  href='https://docs.google.com/forms/d/e/1FAIpQLSdFnzdCogUZq__MMmXS8_-rRkOOyp9DQQhZw1RT0V9UVs77_A/viewform'
-                  className={`block px-3 py-2 rounded-md text-base font-medium ${
-
-                      "hover:bg-blue-300 hover:text-white"
-                  }`}
-                >
-                  التسجيل في المسابقة
-                </a>
-             
+            <a
+              href={NEW_REGISTRATION_LINK}
+              className={`block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-300 hover:text-white`}
+            >
+              التسجيل في المسابقة
+            </a>
           </div>
         </div>
       )}

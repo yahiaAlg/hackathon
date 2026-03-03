@@ -3,18 +3,19 @@ import {
   instagram,
   appDev,
   frontEnd,
-  rz,
-  sesc,
-  agtec,
-  incub,
-  univ,
-  encu,
+  auth,
   competition,
   winners,
-  auth,
   ai,
   challenge
 } from "../assets";
+
+// New partner logos
+import incubateur from "../assets/incubateur.png";
+import logoHak from "../assets/LOGO HAK.png";
+import odej from "../assets/Odej.png";
+import university from "../assets/university.png";
+import urfa from "../assets/URFA.png";
 
 // Define types for each entity
 
@@ -27,11 +28,6 @@ interface NavLink {
   id: string;
   title: string;
   link: string;
-}
-
-interface Service {
-  title: string;
-  icon: string;
 }
 
 interface Technology {
@@ -55,30 +51,11 @@ interface Testimonial {
   image: string;
 }
 
-interface ProjectTag {
-  name: string;
-  color: string;
-}
-
-interface Project {
-  name: string;
-  description: string;
-  tags: ProjectTag[];
-  image: string;
-  source_code_link: string;
-}
-
 // Define data using the types
 
 const media: Media[] = [
-  {
-    name: 'fb',
-    icon: fb,
-  },
-  {
-    name: 'instagram',
-    icon: instagram,
-  },
+  { name: "fb", icon: fb },
+  { name: "instagram", icon: instagram },
 ];
 
 export const navLinks: NavLink[] = [
@@ -92,125 +69,91 @@ export const navLinks: NavLink[] = [
     title: "دردشة مع الذكاء الاصطناعي",
     link: "ai",
   },
-  
-  // {
-  //   id: "challenge",
-  //   title: "Challenge",
-  //   link: "challenge",
-  // }
 ];
 
 const technologies: Technology[] = [
-  {
-    name: "sesc",
-    icon: sesc,
-  },
-  {
-    name: "encu",
-    icon: encu,
-  },
-  {
-    name: "Ag-Tec",
-    icon: agtec,
-  },
-  {
-    name: "RZ-tech",
-    icon: rz,
-  },
-  {
-    name: "incubateur",
-    icon: incub,
-  },
-  {
-    name: "UFAS1",
-    icon: univ,
-  },
- 
- 
+  { name: "حاضنة فرحات عباس",         icon: incubateur },
+  { name: "هاكثون الهندسة العكسية",    icon: logoHak    },
+  { name: "ODEJ",                       icon: odej       },
+  { name: "جامعة سطيف 1",              icon: university  },
+  { name: "URFA",                       icon: urfa       },
 ];
+
+// المسار الرئيسي: الهندسة العكسية
 const experiences: Experience[] = [
-  // المسار الأول: الذكاء الاصطناعي لحلول رقمية مبتكرة
   {
-    title: "الذكاء الاصطناعي لحلول رقمية مبتكرة",
-    company_name: "المسار الأول",
+    title: "الهندسة العكسية — التفكيك والتحليل",
+    company_name: "المسار الرئيسي",
     icon: frontEnd,
     iconBg: "#383E56",
     points: [
-      "تطوير تطبيقات أو مواقع تعتمد على الذكاء الاصطناعي لحل مشكلات مجتمعية.",
-      "تصميم واجهات مستخدم سهلة الاستخدام مع دمج الذكاء الاصطناعي.",
-      "التركيز على الابتكار والتأثير الإيجابي على المجتمع.",
+      "تفكيك منتج صناعي قائم وفهم بنيته الداخلية ووظائفه.",
+      "توثيق المكونات والتقنيات المستخدمة في المنتج الأصلي.",
+      "تحديد نقاط الضعف والفرص التحسينية من الناحية التقنية.",
     ],
   },
   {
-    title: "التحديات ومعايير التقييم",
-    company_name: "المسار الأول",
+    title: "إعادة التصميم والتحسين",
+    company_name: "المسار الرئيسي",
     icon: appDev,
     iconBg: "#383E56",
     points: [
-      "تحديد فكرة مبتكرة قابلة للتطبيق.",
-      "تصميم واجهة مستخدم سلسة وسهلة الاستخدام.",
-      "معايير التقييم: الابتكار، التأثير، تجربة المستخدم، والكفاءة التقنية.",
+      "إعادة تصميم المنتج ليكون أكثر كفاءة وأقل تكلفة.",
+      "تطوير نموذج أولي وظيفي (MVP) قابل للتصنيع المحلي.",
+      "معايير التقييم: الابتكار، الكفاءة التقنية، قابلية التصنيع المحلي.",
     ],
   },
-  
 ];
-const experiencesnd: Experience[] = [
 
-  // المسار الثاني: ريادة الأعمال الرقمية ونماذج الأعمال
+// المسارات الفرعية: التحليل التقني والاقتصادي
+const experiencesnd: Experience[] = [
   {
-    title: "ريادة الأعمال الرقمية ونماذج الأعمال",
-    company_name: "المسار الثاني",
+    title: "التحليل التقني والاقتصادي",
+    company_name: "المسارات الفرعية",
     icon: ai,
     iconBg: "#E6DEDD",
     points: [
-      "بناء نموذج عمل رقمي متكامل لمشاريع الذكاء الاصطناعي.",
-      "تحليل السوق والمنافسين لتحديد فرص النجاح.",
-      "وضع استراتيجيات تسويقية مبتكرة لجذب المستخدمين.",
+      "دراسة جدوى اقتصادية شاملة للمنتج المُعاد تصميمه.",
+      "تحليل تكاليف التصنيع المحلي مقارنةً بالاستيراد.",
+      "دمج البُعد التقني والاقتصادي في رؤية متكاملة.",
     ],
   },
   {
-    title: "التحديات ومعايير التقييم",
-    company_name: "المسار الثاني",
+    title: "نموذج العمل والتسويق الصناعي",
+    company_name: "المسارات الفرعية",
     icon: challenge,
     iconBg: "#E6DEDD",
     points: [
-      "تطوير نموذج عمل يحدد الإيرادات والقيمة المضافة.",
-      "إجراء تحليل للسوق وتحديد الفئة المستهدفة.",
+      "بناء نموذج عمل واضح يحدد القيمة المضافة وآليات الإيرادات.",
+      "وضع استراتيجية تسويق صناعي لاستهداف القطاعات المناسبة.",
       "معايير التقييم: الابتكار في النموذج، قابلية التنفيذ، واستراتيجية التسويق.",
     ],
   },
-
 ];
-
 
 const testimonials: Testimonial[] = [
   {
-    testimonial: "فترة التسجيل في الهاكثون من 6 فيفري إلى 15 فيفري 2025 أونلاين.",
-    name: "المرحلة الأولى: فترة التسجيل",
-    designation: "Public Health Advisor",
-    company: "World Health Organization",
+    testimonial: "التسجيل مفتوح لجميع الطلبة من مختلف الجامعات. يتكون الفريق من 4 طلبة على الأكثر (ميكانيك، إلكترونيك، اقتصاد/تسيير). آخر أجل للتسجيل فيفري 2026.",
+    name: "المرحلة الأولى: التسجيل",
+    designation: "",
+    company: "",
     image: auth,
   },
   {
+    testimonial: "تنطلق مجريات المسابقة يوم 31 مارس 2026. تُعلن لجنة المسابقة عن التفاصيل لحظات قبل الانطلاق، وتُمنح الفرق مدة 30 ساعة لتقديم مشروعهم النهائي.",
     name: "المرحلة الثانية: المسابقة",
-    testimonial: "المسابقة حضوري يوم 26 فيفري 2025 لمدة 8 ساعات.",
-    designation: "Founder",
-    company: "Global Education Fund",
+    designation: "",
+    company: "",
     image: competition,
   },
   {
-    
-    name: "المرحلة الثالثة: عرض المشاريع",
-    testimonial:
-      "في اليوم الثاني، يتم عرض المشاريع أمام لجنة التحكيم لمدة 10 دقائق لكل فريق، ثم يتم انتقاء أفضل 3 مشاريع لكل مسار.",
-    designation: "Environmental Scientist",
-    company: "Green Earth Initiative",
+    testimonial: "يوم 2 أبريل 2026 يُمنح لكل فريق 10 دقائق لعرض مشروعه أمام لجنة التحكيم. يُعلن عن النتائج وتُقدَّم الجوائز في نفس اليوم، مع احتضان المشروع الفائز داخل الحاضنة الجامعية.",
+    name: "المرحلة الثالثة: العرض والتكريم",
+    designation: "",
+    company: "",
     image: winners,
   },
 ];
 
-
-
 // Export the data
-
 export { technologies, experiences, experiencesnd, testimonials, media };

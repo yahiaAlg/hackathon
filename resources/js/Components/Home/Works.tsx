@@ -12,7 +12,7 @@ import {
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/Components/ui/carousel"
+} from "@/Components/ui/carousel";
 import { Card, CardContent } from "../ui/card";
 
 const Works: React.FC = () => {
@@ -25,8 +25,8 @@ const Works: React.FC = () => {
   return (
     <>
       <motion.div variants={textVariant(0.1)} className="text-center">
-        <p className="sm:text-[18px] text-[14px] text-[#084695] uppercase tracking-wider">what are your events?</p>
-        <h2 className={`${styles.sectionHeadText}`}>Events</h2>
+        <p className="sm:text-[18px] text-[14px] text-light uppercase tracking-wider">لمحات من فعالياتنا</p>
+        <h2 className={`${styles.sectionHeadText} text-center`}>معرض الفعاليات</h2>
       </motion.div>
 
       <div className='w-full flex justify-center'>
@@ -34,7 +34,7 @@ const Works: React.FC = () => {
           variants={fadeIn("up", "tween", 0.1, 1)}
           className='mt-3 text-2xl text-center leading-[40px]'
         >
-          Following projects showcase my skills and experience through real-world examples. Each event is briefly described with links to resources. They reflect my ability to manage and organize projects effectively.
+          تعكس هذه اللقطات روح التعاون والإبداع التي يتميز بها هاكثون الهندسة العكسية، حيث يجتمع الطلبة المبتكرون من مختلف التخصصات لمواجهة تحديات صناعية حقيقية.
         </motion.p>
       </div>
 

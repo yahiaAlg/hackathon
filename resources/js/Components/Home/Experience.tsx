@@ -13,17 +13,14 @@ import { experiencesnd } from "@/constants";
 import { SectionWrapper } from "@/hoc";
 import { textVariant } from "@/utils/motion";
 
-// Define the types for the experience object
 interface Experience {
   title: string;
   company_name: string;
   icon: string;
   iconBg: string;
-  
   points: string[];
 }
 
-// Define the props type for ExperienceCard
 interface ExperienceCardProps {
   experience: Experience;
 }
@@ -36,7 +33,6 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience }) => {
         color: "#fff",
       }}
       contentArrowStyle={{ borderRight: "7px solid  #fff" }}
-      
       iconStyle={{ background: experience.iconBg }}
       icon={
         <div className="flex justify-center items-center w-full h-full">
@@ -65,7 +61,6 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience }) => {
           </li>
         ))}
       </ul>
-
     </VerticalTimelineElement>
   );
 };
@@ -73,21 +68,22 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience }) => {
 const Experience: React.FC = () => {
   return (
     <>
-      {/* Provide a delay value when calling textVariant */}
       <motion.div variants={textVariant(0.1)}>
         <p className={`sm:text-[18px] text-[14px] text-light uppercase tracking-wider text-center`}>كيف تسير المسابقة؟</p>
-        <h2 className={`text-white font-black md:text-[60px] sm:text-[50px] xs:text-[40px] text-[30px] text-center`}>مسارات الهاكثون </h2>
+        <h2 className={`text-white font-black md:text-[60px] sm:text-[50px] xs:text-[40px] text-[30px] text-center`}>مسارات الهاكثون</h2>
       </motion.div>
 
       <div className="mt-20 flex flex-col">
-        <h1 className="text-white font-bold text-4xl text-center my-5">المسار الأول</h1><br />
+        <h1 className="text-white font-bold text-4xl text-center my-5">المسار الرئيسي: الهندسة العكسية</h1><br />
 
         <VerticalTimeline>
           {experiences.map((experience, index) => (
             <ExperienceCard key={`experience-${index}`} experience={experience} />
           ))}
         </VerticalTimeline>
-        <h1 className="text-white font-bold text-4xl text-center my-5">المسار الثاني</h1><br />
+
+        <h1 className="text-white font-bold text-4xl text-center my-5">المسارات الفرعية: التحليل التقني والاقتصادي</h1><br />
+
         <VerticalTimeline>
           {experiencesnd.map((experience, index) => (
             <ExperienceCard key={`experience-${index}`} experience={experience} />

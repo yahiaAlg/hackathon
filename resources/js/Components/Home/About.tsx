@@ -3,8 +3,7 @@ import { motion } from 'framer-motion';
 import { Tilt } from 'react-tilt';
 import { styles } from '@/styles';
 import { fadeIn, textVariant } from '@/utils/motion';
-import { FaTrophy, FaChalkboardTeacher,FaLightbulb } from "react-icons/fa";
-import { MdSchool } from "react-icons/md";
+import { FaTrophy, FaChalkboardTeacher, FaLightbulb } from "react-icons/fa";
 import { SectionWrapper } from '@/hoc';
 
 const About: React.FC = () => {
@@ -15,15 +14,15 @@ const About: React.FC = () => {
 
       <div className="z-10 mt-[5rem] md:mt-0">
         <motion.div variants={textVariant(0.5)}>
-          <p className={`${styles.sectionSubText} text-right`}>ماهو هذا الهاكاثون؟</p>
-          <h2 className="text-white font-black md:text-[60px] text-right sm:text-[50px] xs:text-[40px] text-[30px]"> طبيعة النشاط </h2>
+          <p className={`${styles.sectionSubText} text-right`}>ماهو هذا الهاكثون؟</p>
+          <h2 className="text-white font-black md:text-[60px] text-right sm:text-[50px] xs:text-[40px] text-[30px]">طبيعة النشاط</h2>
         </motion.div>
 
         <motion.p
           variants={fadeIn('up', 'tween', 0.1, 1)}
           className="mt-4 text-2xl leading-[40px] text-right text-secondary"
         >
-          تنظم حاضنة الأعمال بجامعة سطيف 1 هاكثون بعنوان "الذكاء الاصطناعي في خدمة المجتمع"، والذي يهدف إلى تعزيز الابتكار واستخدام التقنيات الحديثة في تطوير حلول عملية تساهم في تحسين حياة المجتمع من خلال الذكاء الاصطناعي.   
+          تنظم حاضنة فرحات عباس بجامعة سطيف 1 بالتعاون مع وحدة أبحاث التصنيع الإضافي سطيف هاكثون الهندسة العكسية — النسخة الأولى، ويربط الجامعة بالقطاع الصناعي من خلال تحدٍّ واقعي يجمع بين التحليل التقني والرؤية الاقتصادية. يهدف الحدث إلى حشد مهارات الطلبة المبتكرين وطلبة الدكتوراه حول مشكلة صناعية حقيقية وفق منهجية الهندسة العكسية، التي تقوم على تفكيك منتج قائم وفهم بنيته ووظائفه، ثم إعادة تصميمه أو تحسينه بما يجعله أكثر كفاءة، أقل تكلفة، وأكثر قابلية للتصنيع المحلي.
         </motion.p>
 
         <div className="mt-20 flex flex-wrap justify-center gap-10">
@@ -34,7 +33,7 @@ const About: React.FC = () => {
             >
               <div className="bg-tertiary text-white border border-purple-500 rounded-[20px] py-5 px-12 w-[250px] h-[280px] flex justify-evenly items-center flex-col">
                 <FaLightbulb size={82} />
-                <h3 className="font-bold text-center">ابتكار وتطوير </h3>
+                <h3 className="font-bold text-center">تعزيز الكفاءات الوطنية</h3>
               </div>
             </motion.div>
           </Tilt>
@@ -46,7 +45,7 @@ const About: React.FC = () => {
             >
               <div className="bg-tertiary text-white border border-purple-500 rounded-[20px] py-5 px-12 w-[250px] h-[280px] flex justify-evenly items-center flex-col">
                 <FaChalkboardTeacher size={82} />
-                <h3 className="font-bold text-center">توجيه وإرشاد </h3>
+                <h3 className="font-bold text-center">الابتكار الصناعي المحلي</h3>
               </div>
             </motion.div>
           </Tilt>
@@ -58,7 +57,7 @@ const About: React.FC = () => {
             >
               <div className="bg-tertiary text-white border border-purple-500 rounded-[20px] py-5 px-12 w-[250px] h-[280px] flex justify-evenly items-center flex-col">
                 <FaTrophy size={82} />
-                <h3 className="font-bold text-center">منافسة وتحديات</h3>
+                <h3 className="font-bold text-center">العمل التعاوني متعدد التخصصات</h3>
               </div>
             </motion.div>
           </Tilt>
